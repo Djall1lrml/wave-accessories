@@ -535,4 +535,52 @@ th { background: #1E1E24; font-family: Inter, sans-serif; text-transform: upperc
 
 @media (max-width: 370px) {
   .nav .brand-text { display: none; }
+}/* Responsive header: readable on every phone */
+@media (max-width: 860px) {
+  .nav {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    gap: clamp(4px, 1.6vw, 10px);
+    padding: clamp(8px, 2.4vw, 12px) clamp(10px, 3.5vw, 16px);
+  }
+  .nav .brand {
+    flex: 1 1 auto;
+    min-width: 0;
+    gap: clamp(6px, 2vw, 10px);
+    overflow: hidden;
+  }
+  .nav .brand img {
+    height: clamp(24px, 7vw, 34px) !important;
+    width: auto;
+    flex-shrink: 0;
+  }
+  .nav .brand-text {
+    display: inline-block !important;
+    min-width: 0;
+    font-size: clamp(14px, 4.4vw, 20px);
+    letter-spacing: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .burger {
+    margin-left: 0;
+    font-size: clamp(20px, 6vw, 26px);
+    padding: 2px 4px;
+    flex-shrink: 0;
+  }
+  .tools { gap: clamp(4px, 1.6vw, 8px); flex-shrink: 0; }
+  .tools button {
+    padding: clamp(4px, 1.4vw, 7px) clamp(6px, 2vw, 10px);
+    font-size: clamp(12px, 3.6vw, 15px);
+  }
+  .cart {
+    font-size: clamp(11px, 3.2vw, 14px);
+    letter-spacing: .5px;
+    white-space: nowrap;
+  }
+  .count {
+    font-size: clamp(10px, 3vw, 12px);
+    padding: 1px clamp(5px, 1.8vw, 8px);
+  }
 }
