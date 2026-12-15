@@ -518,4 +518,21 @@ th { background: #1E1E24; font-family: Inter, sans-serif; text-transform: upperc
     padding: 2px 6px;
     margin-bottom: 4px;
   }
+}/* Fix: header fits on small phones */
+.nav .brand, .tools, .burger { flex-shrink: 0; }
+.nav .brand { min-width: 0; }
+
+@media (max-width: 480px) {
+  .nav { padding: 10px 10px; gap: 6px; }
+  .nav .brand img { height: 26px !important; }
+  .nav .brand-text { font-size: 15px; letter-spacing: 0; }
+  .burger { font-size: 20px; padding: 2px 4px; }
+  .tools { gap: 4px; }
+  .tools button { padding: 4px 7px; font-size: 13px; }
+  .cart { font-size: 12px; letter-spacing: .5px; }
+  .count { padding: 0 6px; font-size: 11px; }
+}
+
+@media (max-width: 370px) {
+  .nav .brand-text { display: none; }
 }
