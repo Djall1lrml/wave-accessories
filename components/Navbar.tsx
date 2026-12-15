@@ -68,6 +68,7 @@ export default function Navbar({ lang, theme }: { lang: Lang; theme: "light" | "
       {open && <div className="nav-backdrop" onClick={() => setOpen(false)} />}
 
       <nav className={open ? "open" : ""}>
+  <button type="button" className="nav-close" aria-label="Close menu" onClick={() => setOpen(false)}>✕</button>
         {links.map((l) => (
           <Link key={l.key} href={l.href} className={isActive(l.href) ? "active" : ""}>
             {t[l.key]}
