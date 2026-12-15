@@ -462,3 +462,20 @@ th { background: #1E1E24; font-family: Inter, sans-serif; text-transform: upperc
 [data-theme="dark"] .pc-title a { color: #F5EFE0; }
 [data-theme="dark"] .footer { background: #111114; }
 [data-theme="dark"] th { background: #111114; }
+/* Fix: keep the mobile drawer fixed to the screen */
+@media (max-width: 860px) {
+  .nav {
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+}/* Fix: stop admin rows stretching on mobile */
+@media (max-width: 860px) {
+  .admin {
+    min-height: auto;
+    align-content: start;
+    grid-template-rows: auto auto;
+  }
+  .admin-topbar {
+    padding: 12px 14px;
+  }
+}
